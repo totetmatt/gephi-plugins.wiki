@@ -30,7 +30,7 @@ If you want to share it for a class for example, either everybody has to do this
 
 ## Initial Configuration
 
-* Start Gephi with the Twitter Stream Import on the windows
+* Start Gephi with the Twitter Stream Import loaded.
 
 * Click on **Credentials** and fill up with the informations we got previously. You won't need to pass theses informations later on, it will be automatically reloaded.
 
