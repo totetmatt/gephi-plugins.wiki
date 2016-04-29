@@ -17,10 +17,10 @@ To start, you will need :
 * Go down the page and click on **Create my Access Token**
 
 * Now we have everything, you need to keep somewhere theses informations : 
-* Consumer Key (API Key)
-* Consumer Secret (API Secret)
-* Access Token
-* Access Token Secret
+ * Consumer Key (API Key)
+ * Consumer Secret (API Secret)
+ * Access Token
+ * Access Token Secret
 
 ### Some Limitations
 
