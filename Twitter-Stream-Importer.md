@@ -32,12 +32,12 @@ If you want to share it for a class for example, either everybody has to do this
 
 * Start Gephi with the Twitter Stream Import on the windows
 
-* Click on *Credentials* and fill up with the informations we got previously. You won't need to pass theses informations later on, it will be automatically reloaded.
+* Click on **Credentials** and fill up with the informations we got previously. You won't need to pass theses informations later on, it will be automatically reloaded.
 
 * Do your query
 
 * Choose the Network Logic
 
-* Click on Connect
+* Click on **Connect**
 
 * Enjoy & Graph
